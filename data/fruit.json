@@ -1,0 +1,33 @@
+[
+    {
+        "fruit": "apple",
+        "color": "red",
+        "vitamin": "C"
+    },
+    {
+        "fruit": "banana",
+        "color": "yellow",
+        "vitamin": "B6"
+    },
+    {
+        "0": {
+            "brand": "Toyota",
+            "model": "Corolla",
+            "year": 2018,
+            "color": "white"
+        },
+        "1": {
+            "brand": "Honda",
+            "model": "Civic",
+            "year": 2020,
+            "color": "black"
+        },
+        "2": {
+            "brand": "BMW",
+            "model": "M5",
+            "year": 2022,
+            "color": "blue"
+        },
+        "id": "4ce24fef-e3d8-41e1-8e0a-3ed9dd2ce17d"
+    }
+]

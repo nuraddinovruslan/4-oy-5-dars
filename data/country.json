@@ -1,0 +1,35 @@
+[
+    {
+        "name": "USA",
+        "code": "US"
+    },
+    {
+        "name": "Germany",
+        "code": "DE"
+    },
+    {
+        "name": "Japan",
+        "code": "JP"
+    },
+    {
+        "0": {
+            "brand": "Toyota",
+            "model": "Corolla",
+            "year": 2018,
+            "color": "white"
+        },
+        "1": {
+            "brand": "Honda",
+            "model": "Civic",
+            "year": 2020,
+            "color": "black"
+        },
+        "2": {
+            "brand": "BMW",
+            "model": "M5",
+            "year": 2022,
+            "color": "blue"
+        },
+        "id": "7db545c1-0ba6-4826-9c46-5a3328cf8284"
+    }
+]

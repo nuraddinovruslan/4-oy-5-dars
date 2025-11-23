@@ -1,0 +1,16 @@
+[
+   
+    {
+        "0": {
+            "animal": "cat",
+            "skinColor": "black, white",
+            "voice": "meow, meow"
+        },
+        "1": {
+            "animal": "dog",
+            "skinColor": "brown",
+            "voice": "woof, woof"
+        },
+        "id": "7664a3d4-f410-4c2b-817c-07d901bc8a32"
+    }
+]

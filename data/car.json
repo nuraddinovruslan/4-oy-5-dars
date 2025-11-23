@@ -1,0 +1,23 @@
+[
+    {
+        "0": {
+            "brand": "Toyota",
+            "model": "Corolla",
+            "year": 2018,
+            "color": "white"
+        },
+        "1": {
+            "brand": "Honda",
+            "model": "Civic",
+            "year": 2020,
+            "color": "black"
+        },
+        "2": {
+            "brand": "BMW",
+            "model": "M5",
+            "year": 2022,
+            "color": "blue"
+        },
+        "id": "bfd4214b-2b07-4d54-aec3-f88a795807ac"
+    }
+]
